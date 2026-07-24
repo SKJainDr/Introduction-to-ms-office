@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Introduction to MS-Office — Dr. S. K. Jain</title>
+<meta name="description" content="Bilingual notes on MS Word, Excel and PowerPoint by Dr. S. K. Jain — read online or download the PDF.">
+<style>
+  :root {
+    --blue: #1f4e79;
+    --blue-light: #eaf1f8;
+    --text: #23292f;
+    --muted: #5b6570;
+    --border: #d9e2ea;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--text);
+    background: #fafbfc;
+  }
+  header {
+    background: linear-gradient(135deg, var(--blue), #2e6da4);
+    color: #fff;
+    padding: 2.5rem 1.5rem 2rem;
+    text-align: center;
+  }
+  header h1 {
+    margin: 0 0 0.4rem;
+    font-size: 1.7rem;
+    font-weight: 700;
+  }
+  header p {
+    margin: 0.2rem 0;
+    opacity: 0.92;
+    font-size: 1rem;
+  }
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 1.5rem;
+  }
+  .actions {
+    display: flex;
+    gap: 0.75rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 1.5rem;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.7rem 1.3rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .btn-primary {
+    background: #fff;
+    color: var(--blue);
+  }
+  .btn-secondary {
+    background: rgba(255,255,255,0.12);
+    color: #fff;
+    border: 1px solid rgba(255,255,255,0.5);
+  }
+  .btn:hover { transform: translateY(-1px); box-shadow: 0 4px 10px rgba(0,0,0,0.15); }
+
+  .card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-top: 1.5rem;
+  }
+  .card h2 {
+    margin-top: 0;
+    font-size: 1.15rem;
+    color: var(--blue);
+  }
+  .toc-list {
+    columns: 2;
+    column-gap: 2rem;
+    padding-left: 1.1rem;
+    font-size: 0.92rem;
+    color: var(--muted);
+  }
+  .toc-list li { margin-bottom: 0.4rem; break-inside: avoid; }
+
+  .viewer-wrap {
+    margin-top: 1.5rem;
+  }
+  .viewer-wrap h2 {
+    font-size: 1.15rem;
+    color: var(--blue);
+    margin-bottom: 0.75rem;
+  }
+  .pdf-frame {
+    width: 100%;
+    height: 85vh;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: #fff;
+  }
+  .fallback {
+    text-align: center;
+    padding: 2rem;
+    color: var(--muted);
+    background: var(--blue-light);
+    border-radius: 10px;
+  }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+    padding: 2rem 1rem 3rem;
+  }
+  footer a { color: var(--blue); }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Introduction to MS-Office</h1>
+  <p>MS Word · MS Excel · MS PowerPoint</p>
+  <p>Bilingual notes (English &amp; Hindi) by Dr. S. K. Jain</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="MS-Office-Notes.pdf" download>⬇ Download PDF</a>
+    <a class="btn btn-secondary" href="#viewer">📖 Read Online</a>
+  </div>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h2>About this book</h2>
+    <p>
+      This book is prepared for anyone using MS Office (Word, Excel, PowerPoint) on a Windows
+      computer. It assumes no prior computer background, explaining every concept from first
+      principles, and is equally useful for those using LibreOffice, Google Workspace, WPS Office,
+      and similar software. Each chapter includes step-by-step instructions, worked examples,
+      illustrative diagrams, and practice exercises.
+    </p>
+    <ul class="toc-list">
+      <li>Ch. 0 — Getting Started with MS-Office</li>
+      <li>Ch. 1 — MS Word Lab</li>
+      <li>Ch. 2 — MS Excel Lab</li>
+      <li>Ch. 3 — MS PowerPoint Lab</li>
+      <li>Ch. 4 — Consolidated Comparison &amp; Career Applications</li>
+      <li>Ch. 5 — Keyboard Shortcuts Reference</li>
+      <li>Appendix A — Glossary of Key Terms</li>
+      <li>Appendix B — FAQ &amp; Troubleshooting</li>
+      <li>Appendix C — Sample Question Bank</li>
+    </ul>
+  </div>
+
+  <div class="viewer-wrap" id="viewer">
+    <h2>Read Online</h2>
+    <iframe class="pdf-frame" src="MS-Office-Notes.pdf" title="Introduction to MS-Office PDF viewer">
+      <p class="fallback">
+        Your browser can't display the PDF inline.
+        <a href="MS-Office-Notes.pdf">Click here to open it directly</a>.
+      </p>
+    </iframe>
+  </div>
+
+</div>
+
+<footer>
+  By Dr. S. K. Jain · Free to use and distribute as a complete, unmodified unit.
+</footer>
+
+</body>
+</html>
